@@ -24,9 +24,9 @@ The dataset used in this project is sourced from [Kaggle - Mobile Games A/B Test
 ## Key Findings
 
 ### 1. Retention Analysis (Primary KPI)
-We observed a statistically significant improvement in retention when the gate was placed at Level 30.
-* **1-Day Retention:** **19.0%** (Gate 30) vs 18.2% (Gate 40)
-* **7-Day Retention:** **4.5% Relative Lift** (Gate 30 performed better)
+We observed a statistically significant improvement in 7-day retention when the gate was placed at Level 30.
+* **1-Day Retention:** 44.8% (Gate 30) vs 44.2% (Gate 40), not statistically significant (p = 0.07)
+* **7-Day Retention:** **19.0%** (Gate 30) vs 18.2% (Gate 40), a **4.5% Relative Lift** (p = 0.002)
 * **Conclusion:** Forcing an early break prevents "burnout" and sustains long-term interest.
 
 ![Retention Comparison](figures/retention_comparison.png)
@@ -45,6 +45,6 @@ To confirm this result wasn't due to random chance, we performed a Bootstrap ana
 ## Business Impact & Recommendation
 Based on the analysis, I recommend **keeping the gate at Level 30**.
 
-1.  **Prevent Churn:** Implementing Gate 30 prevents a **~4.5% drop** in the long-term user base.
+1.  **Prevent Churn:** Implementing Gate 30 prevents a **~4.3% drop** in the long-term user base.
 2.  **Maximize LTV:** Higher retention is a leading indicator for higher Lifetime Value (LTV).
 3.  **Ad Revenue Potential:** Since engagement (rounds played) remained stable, the increased retention translates directly to more daily sessions and ad impressions over the player's lifetime.
