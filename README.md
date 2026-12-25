@@ -27,7 +27,7 @@ The dataset used in this project is sourced from [Kaggle - Mobile Games A/B Test
 We observed a statistically significant improvement in 7-day retention when the gate was placed at Level 30.
 * **1-Day Retention:** 44.8% (Gate 30) vs 44.2% (Gate 40), not statistically significant (p = 0.07)
 * **7-Day Retention:** **19.0%** (Gate 30) vs 18.2% (Gate 40), a **4.5% Relative Lift** (p = 0.002)
-* **Conclusion:** Forcing an early break prevents "burnout" and sustains long-term interest.
+* **Hypothesis:** An early forced break may reduce "burnout" and help sustain long-term interest. This dataset does not measure why players return, so the cause is untested.
 
 ![Retention Comparison](figures/retention_comparison.png)
 
